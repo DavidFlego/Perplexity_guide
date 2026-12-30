@@ -681,6 +681,7 @@
   .card,.pricing-card,.az-body{min-width:0}
   p code,td code{overflow-wrap:anywhere}
   .code-block pre{overflow-x:auto}
+  p code,td code{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -697,7 +698,7 @@
   <div class="nav-tabs">
     <button class="nav-tab active" onclick="switchTab('what')">What Is It</button>
     <button class="nav-tab" onclick="switchTab('features')">Core Features</button>
-    <button class="nav-tab" onclick="switchTab('spaces')">Projects</button>
+    <button class="nav-tab" onclick="switchTab('spaces')">Projects &amp; Pages</button>
     <button class="nav-tab" onclick="switchTab('computer')">Computer &amp; Comet</button>
     <button class="nav-tab" onclick="switchTab('pricing')">Pricing</button>
     <button class="nav-tab" onclick="switchTab('api')">Agent API</button>
@@ -708,52 +709,1171 @@
 
 <!-- ─── HERO ─── -->
 <div class="hero">
-  <div class="hero-label">AI Learning Series · Guide 15 · The Signal Lab</div>
+  <div style="display:flex; align-items:center; gap:14px; margin-bottom:16px;">
+    <div style="width:46px; height:46px; border-radius:11px; flex:none; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1.3rem; background:var(--teal); color:var(--bg); font-family:var(--font-head);">P</div>
+    <div>
+      <div style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)">AI Learning Series · Guide 15</div>
+      <div style="font-family:var(--font-head); font-weight:700; font-size:1.3rem; color:var(--text);">The <span style="color:var(--amber);">Perplexity</span> Guide</div>
+    </div>
+  </div>
+  <div class="hero-label">The Signal Lab · A Beginner's Field Guide</div>
   <h1>Perplexity <em>AI</em></h1>
-  <p>An answer engine. It reads the web, writes a short answer and shows where the facts came from. You still do the judging.</p>
-  <div class="hero-stats"><div class="hero-stat"><div class="hero-stat-val">$0</div><div class="hero-stat-label">Free to start</div></div><div class="hero-stat"><div class="hero-stat-val">$20</div><div class="hero-stat-label">Pro per month</div></div><div class="hero-stat"><div class="hero-stat-val">Instant</div><div class="hero-stat-label">New name for Search</div></div><div class="hero-stat"><div class="hero-stat-val">1</div><div class="hero-stat-label">Rule: open the source</div></div></div>
+  <p>An answer engine. Not a list of links: an AI that reads the web, combines what it finds, and shows you where the facts came from. You still do the judging.</p>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-val">$0</div>
+      <div class="hero-stat-label">Free to start</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-val">$20</div>
+      <div class="hero-stat-label">Pro per month</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-val">Instant</div>
+      <div class="hero-stat-label">New name for Search</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-val">1</div>
+      <div class="hero-stat-label">Rule: open the source</div>
+    </div>
+  </div>
 </div>
 
-<div id="tab-what" class="tab-content active"><div class="container"><div class="section-label">Tab 01 — Overview</div><h2>Not a list of links. An answer with sources.</h2><p>Normal web search gives you a list of links. You open them and piece the answer together. Perplexity searches, reads and writes the answer for you, with numbered links to its sources.</p><div class="callout"><div class="callout-body"><p><strong>The analogy:</strong> A librarian points you to the shelf. A research assistant reads the books and hands you a short note with footnotes. You can still check the footnotes.</p></div></div><h3>What happens to your question</h3><div class="flow"><div class="flow-step"><div class="flow-num">1</div><div class="flow-label">You ask</div></div><div class="flow-arrow">→</div><div class="flow-step"><div class="flow-num">2</div><div class="flow-label">It searches the web</div></div><div class="flow-arrow">→</div><div class="flow-step"><div class="flow-num">3</div><div class="flow-label">It reads and combines</div></div><div class="flow-arrow">→</div><div class="flow-step"><div class="flow-num">4</div><div class="flow-label">It answers with citations</div></div></div><h3>Why people use it</h3><div class="card-grid"><div class="card card-teal"><h3>Sources are visible</h3><p>Numbered links sit next to the claims. Click and check.</p></div><div class="card"><h3>Fresh information</h3><p>It searches live, so it can cover recent events.</p></div><div class="card card-amber"><h3>Less clicking</h3><p>You start from a summary, then dig where it matters.</p></div></div><div class="callout"><div class="callout-body"><p><strong>Honest warning:</strong> A citation is not proof. The model can misread a page or pick a weak one. For anything important, open the source.</p></div></div><h3>When to use it, and when not</h3><div class="table-wrap"><table><thead><tr><th>Good fit</th><th>Poor fit</th></tr></thead><tbody><tr><td>Recent events and facts you want to trace</td><td>Writing a story or a personal message</td></tr><tr><td>Comparing products, tools or studies</td><td>Editing a large codebase</td></tr><tr><td>First look at a new topic</td><td>Questions with only private data you cannot upload</td></tr><tr><td>Finding the original source of a claim</td><td>Final legal, medical or money decisions</td></tr></tbody></table></div><h3>How to check a citation in one minute</h3><div class="table-wrap"><table><thead><tr><th>Step</th><th>Ask yourself</th></tr></thead><tbody><tr><td>1. Open the link</td><td>Does the page really say this?</td></tr><tr><td>2. Look at who wrote it</td><td>An official body, a study, a company selling something, or a random blog?</td></tr><tr><td>3. Check the date</td><td>Is it still current?</td></tr><tr><td>4. Find a second source</td><td>Do two independent sources agree? Two copies of one press release do not count.</td></tr></tbody></table></div><h3>What changed in late 2026</h3><div class="table-wrap"><table><thead><tr><th>Change</th><th>What it means</th></tr></thead><tbody><tr><td>Spaces became <strong>Projects</strong> (July)</td><td>Same idea: one place for a topic's files and chats.</td></tr><tr><td>Deep Research and Model Council moved into <strong>Computer</strong> (October)</td><td>They run as built-in skills.</td></tr><tr><td>Search is becoming <strong>Instant</strong> (December)</td><td>You pick how hard it works in the same chat. It is rolling out over time.</td></tr><tr><td>The old Sonar API moved to the <strong>Agent API</strong></td><td>Old code should be updated.</td></tr></tbody></table></div></div></div>
-<div id="tab-features" class="tab-content"><div class="container"><div class="section-label">Tab 02 — Core Features</div><h2>What it does</h2><div class="sub-tabs"><button class="sub-tab active" onclick="switchSub('feat','search')">Search &amp; Effort</button><button class="sub-tab" onclick="switchSub('feat','deep')">Deep Research</button><button class="sub-tab" onclick="switchSub('feat','council')">Model Council</button><button class="sub-tab" onclick="switchSub('feat','models')">Choosing a Model</button><button class="sub-tab" onclick="switchSub('feat','files')">Files</button></div><div id="feat-search" class="sub-content active"><h3>One box, several effort levels</h3><p><strong>Effort</strong> is how hard the system works on your request.</p><div class="callout"><div class="callout-body"><p><strong>The analogy:</strong> Asking a colleague for a quick answer, or asking them to spend the afternoon on it.</p></div></div><div class="table-wrap"><table><thead><tr><th>Level</th><th>Good for</th></tr></thead><tbody><tr><td><strong>Instant</strong></td><td>Quick, cited answers. Perplexity picks the model.</td></tr><tr><td><strong>Light</strong> and <strong>Standard</strong></td><td>Questions that need a few more steps.</td></tr><tr><td><strong>High</strong> and <strong>Ultra</strong></td><td>Deep research and multi-step jobs.</td></tr><tr><td><strong>Custom</strong></td><td>You choose the model yourself.</td></tr></tbody></table></div><div class="callout"><div class="callout-body"><p><strong>Rollout:</strong> In December 2026 this is rolling out to Free and Pro users outside the US on the web. If you do not see Instant yet, Search and Computer work as before. Higher levels need a paid plan.</p></div></div></div><div id="feat-deep" class="sub-content"><h3>A report instead of an answer</h3><p>Deep Research plans several searches, reads many pages and writes a longer report with citations. It now runs as a skill inside Computer on the web, for Pro and Max. Phone and desktop apps may look different.</p><div class="flow"><div class="flow-step"><div class="flow-num">1</div><div class="flow-label">Ask a clear question</div></div><div class="flow-arrow">→</div><div class="flow-step"><div class="flow-num">2</div><div class="flow-label">Check the plan</div></div><div class="flow-arrow">→</div><div class="flow-step"><div class="flow-num">3</div><div class="flow-label">Wait while it reads</div></div><div class="flow-arrow">→</div><div class="flow-step"><div class="flow-num">4</div><div class="flow-label">Verify key claims</div></div></div><div class="table-wrap"><table><thead><tr><th>Use normal search for</th><th>Use Deep Research for</th></tr></thead><tbody><tr><td>One fact or date</td><td>Comparing several options</td></tr><tr><td>Today's headline</td><td>A market or topic overview</td></tr><tr><td>A quick how-to</td><td>Questions with many parts</td></tr></tbody></table></div></div><div id="feat-council" class="sub-content"><h3>Several models, one comparison</h3><p>Model Council sends a question to several models and shows where they agree and differ. It is a Computer skill. Max includes it on the web. Access on other paid plans uses Computer credits or allowance.</p><div class="callout"><div class="callout-body"><p><strong>Careful:</strong> Agreement is a good sign, not proof. Models can share the same mistake.</p></div></div></div><div id="feat-models" class="sub-content"><h3>Bring your own expert</h3><p>Paid users can pick a model. In late 2026 the choices included GPT, Claude and Gemini models. The list changes often, so trust the picker in the app over any guide.</p><p>Leave it on the automatic choice unless you have a reason. Picking a specific model may draw on your higher-effort allowance.</p></div><div id="feat-files" class="sub-content"><h3>Ask about your own documents</h3><p>Upload a PDF, spreadsheet or image and ask about it. It can combine your file with web results.</p><div class="callout"><div class="callout-body"><p><strong>Privacy:</strong> Do not upload private or client data unless your plan and your employer allow it.</p></div></div></div></div></div>
-<div id="tab-spaces" class="tab-content"><div class="container"><div class="section-label">Tab 03 — Projects</div><h2>Keep your research together</h2><div class="sub-tabs"><button class="sub-tab active" onclick="switchSub('sp','projects')">Projects</button><button class="sub-tab" onclick="switchSub('sp','habits')">Good Habits</button></div><div id="sp-projects" class="sub-content active"><h3>One home per topic</h3><p>A <strong>Project</strong> (the new name for Spaces) keeps files, instructions and chats together.</p><div class="callout"><div class="callout-body"><p><strong>The analogy:</strong> A labelled box for one job. Everything about that job goes in the box.</p></div></div><div class="card-grid"><div class="card card-teal"><h3>Add files</h3><p>Reports, papers and notes the answers should use.</p></div><div class="card"><h3>Set instructions</h3><p>For example: "Prefer peer-reviewed sources. Say when evidence is weak."</p></div><div class="card card-amber"><h3>Keep threads</h3><p>Come back next week and continue where you stopped.</p></div></div></div><div id="sp-habits" class="sub-content"><h3>Get better answers</h3><div class="table-wrap"><table><thead><tr><th>Instead of</th><th>Try</th></tr></thead><tbody><tr><td>"AI in health"</td><td>"Which hospitals in Europe report using AI to read X-rays, since 2025?"</td></tr><tr><td>"Is this true?"</td><td>"Find the original source for this claim and quote the figure."</td></tr><tr><td>One giant question</td><td>Start broad, then ask follow-ups.</td></tr></tbody></table></div></div></div></div>
-<div id="tab-computer" class="tab-content"><div class="container"><div class="section-label">Tab 04 — Agents</div><h2>Computer and Comet</h2><div class="sub-tabs"><button class="sub-tab active" onclick="switchSub('cp','computer')">Computer</button><button class="sub-tab" onclick="switchSub('cp','jobs')">Example Jobs</button><button class="sub-tab" onclick="switchSub('cp','comet')">Comet Browser</button></div><div id="cp-computer" class="sub-content active"><h3>An agent that does the work</h3><p>An <strong>agent</strong> takes many steps on its own. Computer can research, make documents, use connected apps and run scheduled tasks. Deep Research and Model Council live here as skills.</p><div class="callout"><div class="callout-body"><p><strong>The analogy:</strong> Search tells you where the flights are. An agent compares them, builds the plan and waits for your yes.</p></div></div><div class="callout"><div class="callout-body"><p><strong>Cost and safety:</strong> Longer jobs use an allowance or credits. Check auto-refill in your settings, because it may buy more credits. Give it only the access it needs, and review before it sends or buys anything.</p></div></div></div><div id="cp-jobs" class="sub-content"><h3>Jobs that suit an agent</h3><div class="table-wrap"><table><thead><tr><th>Job</th><th>What to ask for</th><th>Check before you trust it</th></tr></thead><tbody><tr><td>Market scan</td><td>Compare five tools on price, limits and data handling. Link each claim.</td><td>Prices and dates on the vendor pages</td></tr><tr><td>Weekly watch</td><td>Every Monday, list new rules on a topic.</td><td>That the links are new, and the run cost</td></tr><tr><td>Document review</td><td>Compare two versions of a contract and list changes.</td><td>Every change against the originals</td></tr><tr><td>Trip plan</td><td>Three options with times and prices.</td><td>Availability, before you book</td></tr></tbody></table></div><div class="callout"><div class="callout-body"><p><strong>Brief it like a colleague:</strong> Give the goal, the limits, the format you want and when to stop and ask you.</p></div></div></div><div id="cp-comet" class="sub-content"><h3>A browser with an assistant</h3><p><strong>Comet</strong> is Perplexity's free web browser. You can ask about the page you are reading, sum up articles and hand it small tasks.</p><div class="callout"><div class="callout-body"><p><strong>Watch out:</strong> A web page can hide text that tries to trick an AI agent. This is called <strong>prompt injection</strong>. Do not let it act on your bank or mail without watching.</p></div></div></div></div></div>
-<div id="tab-pricing" class="tab-content"><div class="container"><div class="section-label">Tab 05 — Pricing</div><h2>What you pay</h2><p>US prices in December 2026. Allowances change often, and Perplexity does not publish a size for every one.</p><div class="pricing-grid"><div class="pricing-card"><div class="plan-name">Free</div><div class="plan-price">$0</div><div class="plan-period">free</div><ul class="plan-features"><li>Weekly Instant allowance</li><li>Comet browser</li><li>Higher effort needs an upgrade</li></ul></div><div class="pricing-card"><div class="plan-name">Pro</div><div class="plan-price">$20</div><div class="plan-period">per month, about $16.67 yearly</div><ul class="plan-features"><li>Weekly Instant allowance</li><li>Separate weekly allowance for higher effort</li><li>Model choice</li><li>Deep Research and Computer</li></ul></div><div class="pricing-card"><div class="plan-name">Max</div><div class="plan-price">$200</div><div class="plan-period">per month</div><ul class="plan-features"><li>Highest limits</li><li>Model Council</li><li>Monthly Computer credits</li><li>Earliest new features</li></ul></div><div class="pricing-card"><div class="plan-name">Enterprise</div><div class="plan-price">from $40</div><div class="plan-period">per seat per month</div><ul class="plan-features"><li>Admin controls</li><li>Team billing</li><li>Stronger data protections</li></ul></div></div><div class="callout"><div class="callout-body"><p><strong>Which one?:</strong> Start free. Move to Pro when you hit limits weekly. Choose Max only if you use long agent jobs a lot. Max costs ten times as much as Pro.</p></div></div></div></div>
-<div id="tab-api" class="tab-content"><div class="container"><div class="section-label">Tab 06 — For Developers</div><h2>The Agent API</h2><p>An <strong>API</strong> lets your code ask Perplexity questions. The old <strong>Sonar</strong> chat endpoint has reached end of support. New code should use the <strong>Agent API</strong>.</p><div class="callout"><div class="callout-body"><p><strong>The analogy:</strong> The app is eating at the restaurant. The API is ordering ingredients into your own kitchen.</p></div></div><div class="code-label">Terminal — install</div><div class="code-block"><pre>pip install -U perplexityai
-export PERPLEXITY_API_KEY="your-key"   <span class="cm"># never put keys in code</span></pre></div><div class="code-label">Python — an effort level does the tuning for you</div><div class="code-block"><pre>from perplexity import Perplexity
+<!-- ══════════════════════════════════════
+     TAB 1 — WHAT IS PERPLEXITY
+══════════════════════════════════════ -->
+<div id="tab-what" class="tab-content active">
+<div class="container">
 
-client = Perplexity()   <span class="cm"># reads PERPLEXITY_API_KEY</span>
+  <div class="section-label">Tab 01 — Overview</div>
+  <h2>Not a search engine. An answer engine.</h2>
 
-response = client.responses.create(
-    effort="low",       <span class="cm"># fast, low, medium, high ...</span>
-    input="What changed in EU AI rules this month?",
-)
-print(response.output_text)</pre></div><div class="code-label">Python — pick the model and switch on web search</div><div class="code-block"><pre>response = client.responses.create(
-    model="perplexity/sonar",
-    tools=[{"type": "web_search"}],   <span class="cm"># without this: no web, no citations</span>
-    input="Which Python version is the newest stable one?",
-)
+  <p>When you search the classic way, you get a list of links. You click one, skim it, click another, and slowly piece together an answer. Search engines now add AI summaries, but Perplexity was built around the answer from the start.</p>
 
-if response.status == "completed":
-    print(response.output_text)       <span class="cm"># has markers like [web:1]</span>
+  <p>You ask a question in plain English. It searches the web in real time, reads the results, and writes you a direct answer with citations you can verify.</p>
 
-<span class="cm"># Print the source list that the markers point to</span>
-for item in response.output:
-    if item.type == "search_results":
-        for r in item.results:
-            print(f"[web:{r.id}] {r.title} {r.url}")</pre></div><h3>What it costs</h3><div class="table-wrap"><table><thead><tr><th>Part</th><th>Price</th></tr></thead><tbody><tr><td><code>perplexity/sonar</code> tokens</td><td>$0.25 in, $2.50 out per million</td></tr><tr><td>Web search calls</td><td>Charged separately, about $1 per 1,000 for fast search</td></tr><tr><td>Each reply</td><td><code>response.usage.cost</code> shows what you paid</td></tr></tbody></table></div><div class="callout"><div class="callout-body"><p><strong>Moving old code:</strong> The old <code>sonar-pro</code> style calls should be rewritten as Agent API calls. Test answers side by side, because results and costs can differ.</p></div></div></div></div>
-<div id="tab-compare" class="tab-content"><div class="container"><div class="section-label">Tab 07 — Compare</div><h2>Perplexity, ChatGPT and Claude</h2><p>These tools overlap more each month. This is a starting point, not a ranking.</p><div class="table-wrap"><table><thead><tr><th></th><th>Perplexity</th><th>ChatGPT</th><th>Claude</th></tr></thead><tbody><tr><td>Feels like</td><td>Research desk</td><td>All-round assistant</td><td>Writing and work partner</td></tr><tr><td>Often best for</td><td>Finding and citing current facts</td><td>Broad everyday tasks</td><td>Long documents and code</td></tr><tr><td>Citations</td><td>Central to the product</td><td>When it searches</td><td>When it searches</td></tr></tbody></table></div><h3>Using them together</h3><div class="table-wrap"><table><thead><tr><th>Phase</th><th>Tool</th><th>What you do</th></tr></thead><tbody><tr><td>Research</td><td>Perplexity</td><td>Collect facts and open the sources.</td></tr><tr><td>Analysis</td><td>Claude or ChatGPT</td><td>Give it your checked notes. Ask for gaps and counter-arguments.</td></tr><tr><td>Creation</td><td>Claude or ChatGPT</td><td>Draft the piece. Check every figure again.</td></tr></tbody></table></div><div class="callout"><div class="callout-body"><p><strong>Tip:</strong> Run the same three real questions in each. Check the links. Keep the one that wins for your work.</p></div></div></div></div>
-<div id="tab-az" class="tab-content"><div class="container"><div class="section-label">Tab 08 — A–Z Example</div><h2>Project Cartograph</h2><p>Nadia is writing about AI in hospital radiology. Follow her from question to article.</p><div class="az-accordion"><div class="az-header open" onclick="toggleAZ(this)"><span class="az-step">A</span><span class="az-title">Set up a Project</span><span class="az-chevron">›</span></div><div class="az-body"><p>Nadia Osei is a fictional journalist. She creates a Project called "AI in Radiology". Her instructions:</p><div class="code-label">Project instructions</div><div class="code-block"><pre>Prefer peer-reviewed studies and official sources.
-Name the hospital or company when a source does.
-Say clearly when evidence is weak or disputed.</pre></div></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">B</span><span class="az-title">Get the lay of the land</span><span class="az-chevron">›</span></div><div class="az-body"><p>She asks a broad question on Instant. She opens three sources to see if they say what the answer claims.</p></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">C</span><span class="az-title">Run Deep Research</span><span class="az-chevron">›</span></div><div class="az-body"><p>She asks for a report on real use of AI in reading scans since 2025, with risks. She reads the plan first and removes a part she does not need.</p></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">D</span><span class="az-title">Challenge the findings</span><span class="az-chevron">›</span></div><div class="az-body"><p>One number looks too good. She asks: "Find the original study for this figure. Who paid for it?"</p></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">E</span><span class="az-title">Get a second view</span><span class="az-chevron">›</span></div><div class="az-body"><p>If she has Max, she uses Model Council on her main claim. If not, she asks another model the same question and compares.</p></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">F</span><span class="az-title">Add her own material</span><span class="az-chevron">›</span></div><div class="az-body"><p>She uploads interview notes that she has permission to store, with names removed. She asks which claims her notes support.</p></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">G</span><span class="az-title">Watch for updates</span><span class="az-chevron">›</span></div><div class="az-body"><p>She schedules a weekly Computer task to look for new studies. She checks its cost after the first run.</p></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">H</span><span class="az-title">Automate one check</span><span class="az-chevron">›</span></div><div class="az-body">Her developer friend writes a tiny script for the weekly check.<div class="code-label">weekly_check.py</div><div class="code-block"><pre>from perplexity import Perplexity
+  <div class="callout">
+    <div class="callout-icon">💡</div>
+    <div class="callout-body">
+      <p><strong>The analogy:</strong> Google is a library that shows you where the books are. Perplexity is a brilliant research assistant who reads all the books and writes you a summary — with footnotes so you can check her work.</p>
+    </div>
+  </div>
+
+  <h3>How Perplexity processes a question</h3>
+
+  <div class="flow">
+    <div class="flow-step">
+      <div class="flow-num">①</div>
+      <div class="flow-label">You ask</div>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step">
+      <div class="flow-num">②</div>
+      <div class="flow-label">It searches the web</div>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step">
+      <div class="flow-num">③</div>
+      <div class="flow-label">Reads & synthesizes</div>
+    </div>
+    <div class="flow-arrow">→</div>
+    <div class="flow-step">
+      <div class="flow-num">④</div>
+      <div class="flow-label">Answers with citations</div>
+    </div>
+  </div>
+
+  <p>Claims in the response are <strong>numbered and linked</strong> to sources. You can click a citation and jump to the original page. This is the core idea: it shows its work. A citation is not proof, though. The page may say something weaker than the answer does.</p>
+
+  <div class="divider"></div>
+
+  <h2>Three things Perplexity does differently</h2>
+
+  <div class="card-grid">
+    <div class="card card-teal">
+      <div class="card-icon">🔗</div>
+      <h3>Citations on everything</h3>
+      <p>Answers come with numbered sources by default, so you can see where information came from. Other chatbots also cite when they search, but here it is the centre of the product.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📡</div>
+      <h3>Always live</h3>
+      <p>Perplexity searches the web when you ask. It does not rely only on training data. Recent news, research and prices are within reach, as long as a public page has them.</p>
+    </div>
+    <div class="card card-amber">
+      <div class="card-icon">🚫</div>
+      <h3>No ads</h3>
+      <p>Perplexity phased out ads and says it makes money from subscriptions instead. That removes one pressure on answers. It does not make sources unbiased.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>Who uses Perplexity?</h2>
+
+  <p>Perplexity sits in a specific sweet spot. It's not trying to replace ChatGPT for writing or Claude for analysis — it's trying to replace Google for research. The people who get the most out of it are:</p>
+
+  <ul>
+    <li><strong>Professionals who fact-check constantly</strong> — journalists, analysts, lawyers, researchers</li>
+    <li><strong>Knowledge workers</strong> doing competitive intelligence, market research, due diligence</li>
+    <li><strong>Students</strong> who need cited sources for academic work</li>
+    <li><strong>Developers</strong> looking up documentation, comparing libraries, debugging with current answers</li>
+    <li><strong>Anyone who's tired of sifting through search results</strong> to find a simple answer</li>
+  </ul>
+
+  <div class="callout callout-amber">
+    <div class="callout-icon">⚠️</div>
+    <div class="callout-body">
+      <p><strong>What Perplexity is NOT best for:</strong> Writing long creative content, generating code from scratch, or extended back-and-forth conversations. ChatGPT or Claude usually fit those better. Perplexity is strongest at research and checking facts.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>A quick history</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="tag tag-teal">2022</div>
+      <h3>Founded</h3>
+      <p>Aravind Srinivas (ex-Google, DeepMind, OpenAI) co-founds Perplexity AI. The idea: give people direct answers with sources, not a list of links.</p>
+    </div>
+    <div class="card">
+      <div class="tag tag-teal">2023</div>
+      <h3>Growth</h3>
+      <p>Raises funding and launches Pro Search. Use grows fast and the press starts calling it "the Google killer".</p>
+    </div>
+    <div class="card">
+      <div class="tag tag-teal">2024</div>
+      <h3>Expansion</h3>
+      <p>Launches Perplexity Pages, Spaces and the Sonar API. Releases move from "search box" to research platform.</p>
+    </div>
+    <div class="card card-teal">
+      <div class="tag tag-amber">2026</div>
+      <h3>Today</h3>
+      <p>Perplexity Computer, Model Council and the free Comet browser arrive. Spaces become Projects (July). Deep Research and Model Council move into Computer as skills (October). Search is renamed Instant, with effort levels (December).</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 2 — CORE FEATURES
+══════════════════════════════════════ -->
+<div id="tab-features" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 02 — Core Features</div>
+  <h2>What Perplexity actually does</h2>
+  <p>Perplexity has evolved well beyond "smart search." Here's a breakdown of its core capabilities, from the everyday features to the more advanced ones.</p>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('feat', 'search')">Search &amp; Effort</button>
+    <button class="sub-tab" onclick="switchSub('feat', 'deep')">Deep Research</button>
+    <button class="sub-tab" onclick="switchSub('feat', 'focus')">Focus Modes</button>
+    <button class="sub-tab" onclick="switchSub('feat', 'models')">Model Selection</button>
+    <button class="sub-tab" onclick="switchSub('feat', 'files')">Files &amp; Images</button>
+  </div>
+
+  <!-- Pro Search -->
+  <div id="feat-search" class="sub-content active">
+    <h3>Instant and effort levels (was Pro Search)</h3>
+    <p>The everyday search box is now called <strong>Instant</strong>, and you choose how hard it works with an <strong>effort level</strong>: Instant, Light, Standard, High, Ultra or Custom. "Pro Search" is the older name for the deeper style of answer. The new picker is still rolling out, so your screen may differ. What makes an answer different from a Google snippet:</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <h3>Structured answers</h3>
+        <p>Responses are organized with headings, bullet points, and tables where appropriate. Not a wall of text — a usable summary.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔢</div>
+        <h3>Numbered citations</h3>
+        <p>Claims get a number like [1] that links to the original source. Hover to preview it, click to open it.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔄</div>
+        <h3>Follow-up questions</h3>
+        <p>Perplexity suggests related follow-up questions automatically. Each response builds on your conversation — it remembers context across turns.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Real-time web</h3>
+        <p>Searches when you ask, so you can get today's pricing, yesterday's news and this week's research.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">🎓</div>
+      <div class="callout-body">
+        <p><strong>Beginner tip:</strong> Think of a Perplexity thread like a research conversation, not a one-shot query. Ask your first question, then drill deeper with follow-ups. Each follow-up uses your previous answers as context — it's much more efficient than starting a new search every time.</p>
+      </div>
+    </div>
+
+    <h3>Quick answers vs higher effort</h3>
+    <p>Low effort answers fast. Higher effort clarifies the question, searches from more angles and writes a fuller answer. It also uses up your weekly allowance faster.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Feature</th><th>Low effort</th><th>Higher effort</th></tr></thead>
+        <tbody><tr><td>Speed</td><td>Seconds</td><td>Longer, sometimes minutes</td></tr>
+<tr><td>Search depth</td><td>A few searches</td><td>Several angles, more pages</td></tr>
+<tr><td>Answer length</td><td>Short to medium</td><td>Longer, structured</td></tr>
+<tr><td>Best for</td><td>Facts, prices, quick checks</td><td>Comparisons, decisions, messy questions</td></tr>
+<tr><td>Cost to you</td><td>Small share of allowance</td><td>Larger share; upgrade may be needed</td></tr>
+</tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Deep Research -->
+  <div id="feat-deep" class="sub-content">
+    <h3>Deep Research — Multi-step autonomous research</h3>
+    <p>Deep Research does what a human analyst would do: plans a research strategy, searches many times, reads pages, compares sources and writes a report. Since October 2026 it lives in <strong>Computer</strong> as a skill: open Computer and ask for deep research, or pick the skill.</p>
+
+    <div class="highlight-box">
+      <h3>The analogy</h3>
+      <p>Normal search is like asking a question at a reference desk. Deep Research is like hiring a grad student for an afternoon — they go away, read everything, come back a few minutes later with a structured report, footnoted throughout.</p>
+    </div>
+
+    <h3>How Deep Research works, step by step</h3>
+    <ol>
+      <li><strong>You submit a research question</strong> (complex, multi-part, or investigative)</li>
+      <li><strong>It generates a research plan</strong> — several high-level objectives and a list of specific searches</li>
+      <li><strong>It searches and reads</strong> — visits many web pages and reads them</li>
+      <li><strong>It cross-references</strong> — flags contradictions between sources, notes consensus</li>
+      <li><strong>It synthesizes</strong> — writes a structured report with sections, tables, and citations</li>
+    </ol>
+
+    <p>Expect minutes, not seconds. It can cover far more pages than you would open by hand. It can also misread a source, so check the claims that matter.</p>
+
+    <div class="callout callout-amber">
+      <div class="callout-icon">⚡</div>
+      <div class="callout-body">
+        <p><strong>Example:</strong> Someone checking a startup might let Deep Research collect the public facts, then spend their own time verifying the important ones. The tool saves the collecting, not the judging.</p>
+      </div>
+    </div>
+
+    <h3>When to use Deep Research vs regular search</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Use regular search for...</th><th>Use Deep Research for...</th></tr></thead>
+        <tbody>
+          <tr><td>Quick factual lookups ("What's the capital of Finland?")</td><td>Complex multi-angle questions ("How is AI changing radiology diagnosis?")</td></tr>
+          <tr><td>Recent news and events</td><td>Market analysis and competitive intelligence</td></tr>
+          <tr><td>Simple how-to questions</td><td>Due diligence and investment research</td></tr>
+          <tr><td>Looking up prices, hours, contact info</td><td>Academic literature reviews</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>Limits:</strong> Perplexity uses weekly allowances that differ by plan and can change, and it does not publish a size for each one. Check your usage in settings before planning a big job. Deep Research and Computer need a paid plan.</p>
+  </div>
+
+  <!-- Focus Modes -->
+  <div id="feat-focus" class="sub-content">
+    <h3>Focus Modes — Tell Perplexity where to look</h3>
+    <p>By default, Perplexity searches the whole web. Sometimes you want it to focus on certain kinds of source. These used to be called Focus Modes; the app now mostly offers them as <strong>source choices</strong>, and the names and list change between versions.</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Web (default)</h3>
+        <p>Searches across all indexed web pages. Best for general knowledge and current events.</p>
+      </div>
+      <div class="card card-teal">
+        <div class="card-icon">🎓</div>
+        <h3>Academic</h3>
+        <p>Searches scholarly databases: PubMed, Semantic Scholar, arXiv, and more. Cites peer-reviewed papers. Essential for scientific research.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">▶️</div>
+        <h3>Video / YouTube</h3>
+        <p>Finds relevant YouTube videos and summarizes their content — so you can learn from a video without watching all 45 minutes of it.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔴</div>
+        <h3>Social (was Reddit)</h3>
+        <p>Searches discussion sites such as Reddit — great for product reviews, community opinions, and the "has anyone tried X?" type of research.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🛍️</div>
+        <h3>Shopping</h3>
+        <p>Describe what you need and get product comparisons with prices, reviews and specs. This may appear as its own shopping view, not a source choice.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📰</div>
+        <h3>News</h3>
+        <p>Focuses on recent news sources for breaking stories and current events coverage.</p>
+      </div>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">💡</div>
+      <div class="callout-body">
+        <p><strong>Academic is underrated.</strong> For health, climate or economics questions, choose academic sources so citations point to papers, not only blog posts. Still open the paper: an abstract is not the whole study.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Model Selection -->
+  <div id="feat-models" class="sub-content">
+    <h3>Model Selection — Pick your AI brain</h3>
+    <p>Perplexity is not locked to one AI model. Paid users can choose between several strong models. Think of it as choosing which expert to consult. Which ones are on offer changes often, so read the picker instead of memorising names.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th>Best For</th><th>Speed</th><th>Plan Required</th></tr></thead>
+        <tbody><tr><td>Best / Auto</td><td>Most questions; it picks for you</td><td>Varies</td><td>All</td></tr>
+<tr><td>Sonar (Perplexity's own)</td><td>Fast cited answers</td><td>Fast</td><td>All</td></tr>
+<tr><td>Current OpenAI, Anthropic, Google models</td><td>Harder analysis, a second opinion</td><td>Medium</td><td>Paid</td></tr>
+<tr><td>Model Council</td><td>Important decisions: several models at once</td><td>Slow</td><td>Max</td></tr>
+</tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">🧪</div>
+      <div class="callout-body">
+        <p><strong>Model Council (Max):</strong> It sends one question to several models, then shows where they agree, where they differ and what only one of them said. Since October 2026 it runs inside Computer. See the Computer tab.</p>
+      </div>
+    </div>
+
+    <h3>The "Auto" setting</h3>
+    <p>By default Perplexity picks a model for each question. That suits most use. If you need to know exactly which model answered, for example for auditing, choose one yourself or use the API.</p>
+  </div>
+
+  <!-- Files & Images -->
+  <div id="feat-files" class="sub-content">
+    <h3>Files &amp; Images — Ask questions about your documents</h3>
+    <p>Perplexity lets you upload files and images, then ask questions about them. It can read PDFs, analyze data, and describe images — all grounded in both your document and the live web.</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">📄</div>
+        <h3>PDFs &amp; Documents</h3>
+        <p>Upload a report, contract, or research paper. Ask "What are the key risks mentioned in Section 3?" or "Summarize the methodology." Perplexity reads the full document.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🖼️</div>
+        <h3>Images</h3>
+        <p>Upload a photo, chart, or diagram. Ask "What does this graph show?" It describes and analyses the image. Do not use it to judge a health symptom; see a doctor for that.</p>
+      </div>
+      <div class="card card-teal">
+        <div class="card-icon">📊</div>
+        <h3>Spreadsheets &amp; Data</h3>
+        <p>Upload CSV or data files. Ask for summaries, trend analysis, or specific data points. Perplexity can also cross-reference your data against web sources.</p>
+      </div>
+      <div class="card card-amber">
+        <div class="card-icon">🎨</div>
+        <h3>Image Generation</h3>
+        <p>Generate images from text descriptions (Pro tier). The image models on offer change over time. Useful for quick visualizations and mockups alongside your research.</p>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Plan</th><th>File Upload Limits</th><th>Image Generation</th></tr></thead>
+        <tbody><tr><td>Free</td><td>Small number of files, size limits apply</td><td>Limited or none</td></tr>
+<tr><td>Pro / Max</td><td>Larger and more files</td><td>✓ Within your allowance</td></tr>
+<tr><td>Enterprise</td><td>Shared team file libraries</td><td>✓ Admin controlled</td></tr>
+</tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 3 — SPACES & PAGES
+══════════════════════════════════════ -->
+<div id="tab-spaces" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 03 — Projects &amp; Pages</div>
+  <h2>Your research, organized and shareable</h2>
+  <p>Projects and Pages let you organise long-running work and publish what you find.</p>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('sp', 'spaces')">Projects</button>
+    <button class="sub-tab" onclick="switchSub('sp', 'pages')">Pages</button>
+  </div>
+
+  <!-- SPACES -->
+  <div id="sp-spaces" class="sub-content active">
+    <h3>What is a Project? (formerly Space)</h3>
+    <p>A Project is a home for one topic or team. It holds your files, your chats and your standing instructions. Spaces were renamed Projects in July 2026.</p>
+
+    <div class="highlight-box">
+      <h3>The analogy</h3>
+      <p>A Project is like a research office with a dedicated assistant. It already knows the brief and has your reference materials on the shelf.</p>
+    </div>
+
+    <h3>What you can do in a Project</h3>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">📂</div>
+        <h3>Upload project files</h3>
+        <p>Add PDFs, research papers and data files that answers in this Project should use. How many you can add depends on your plan.</p>
+      </div>
+      <div class="card card-teal">
+        <div class="card-icon">📝</div>
+        <h3>Set standing instructions</h3>
+        <p>Tell the AI how to behave here. "Prefer academic sources." "Use bullet points." "This is for a legal context, be precise." The instructions apply to questions in the Project.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💬</div>
+        <h3>Organize threads</h3>
+        <p>Your chats on the topic stay together. Revisit one, continue it, or build on it.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">👥</div>
+        <h3>Collaborate (Enterprise)</h3>
+        <p>Invite team members to a shared Project. Everyone can search, upload files, and build on each other's threads. Team plans add admin controls and larger file libraries.</p>
+      </div>
+    </div>
+
+    <h3>Projects by plan</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Plan</th><th>Files</th><th>Collaboration</th><th>Custom Instructions</th></tr></thead>
+        <tbody><tr><td>Free</td><td>Basic use; tight limits</td><td>✗</td><td>✓ Where available</td></tr>
+<tr><td>Pro / Max</td><td>More files and higher limits</td><td>Sharing options vary</td><td>✓</td></tr>
+<tr><td>Enterprise</td><td>Largest libraries</td><td>✓ Team access and admin</td><td>✓</td></tr>
+</tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">💡</div>
+      <div class="callout-body">
+        <p><strong>Pro tip:</strong> Make a Project for each ongoing subject: competitors, your industry, one client. You stop re-explaining the background every time.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGES -->
+  <div id="sp-pages" class="sub-content">
+    <h3>What is a Page?</h3>
+    <p>A Page turns a research thread into a formatted document with its citations, which you can share by link. Perplexity has reworked this feature more than once and moved the button. If you do not see it, export the thread instead (PDF, Markdown or Word where offered).</p>
+
+    <div class="flow">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-label">Research thread</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-label">Click "Create Page"</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-label">Customize layout</div>
+      </div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step">
+        <div class="flow-num">4</div>
+        <div class="flow-label">Share public URL</div>
+      </div>
+    </div>
+
+    <h3>What a Page includes</h3>
+    <ul>
+      <li>All your research findings, organized with headings and sections</li>
+      <li>Preserved citations — every <span class="citation">[1]</span> still links to the original source</li>
+      <li>Images (if you generated or attached any)</li>
+      <li>Tables and structured data from your research</li>
+      <li>A shareable URL anyone can read, even without a Perplexity account</li>
+    </ul>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">📰</div>
+        <h3>Research reports</h3>
+        <p>Turn a research session into a polished report to share with your team, clients, or stakeholders.</p>
+      </div>
+      <div class="card card-teal">
+        <div class="card-icon">📚</div>
+        <h3>Knowledge articles</h3>
+        <p>Create reference documents for your team on industry trends, competitor analysis, or technical concepts.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎓</div>
+        <h3>Study guides</h3>
+        <p>Students use Pages to publish study guides from research sessions — cited, structured, and shareable.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-amber">
+      <div class="callout-icon">⚠️</div>
+      <div class="callout-body">
+        <p><strong>Before you publish:</strong> Check who can see the Page. Assume a shared link can be read by anyone who has it, and do not include private or client information. Availability differs by plan and has changed over time.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 4 — COMPUTER & COMET
+══════════════════════════════════════ -->
+<div id="tab-computer" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 04 — Autonomous Tools</div>
+  <h2>AI that acts, not just answers</h2>
+  <p>Perplexity Computer and the Comet browser act on your behalf. Deep Research and Model Council now run inside Computer as skills.</p>
+
+  <div class="sub-nav">
+    <button class="sub-tab active" onclick="switchSub('comp', 'computer')">Perplexity Computer</button>
+    <button class="sub-tab" onclick="switchSub('comp', 'comet')">Comet Browser</button>
+    <button class="sub-tab" onclick="switchSub('comp', 'council')">Model Council</button>
+  </div>
+
+  <!-- COMPUTER -->
+  <div id="comp-computer" class="sub-content active">
+    <h3>Perplexity Computer — Autonomous AI agent</h3>
+    <p>Perplexity Computer is an AI agent that does not just search: it acts. You give it a larger task and it works through several steps: browsing, using connected apps, handling files and writing reports. It also runs Deep Research and Model Council.</p>
+
+    <div class="highlight-box">
+      <h3>The analogy</h3>
+      <p>Normal Perplexity is a research assistant who gives you answers. Perplexity Computer is a research assistant who handles the entire project — planning, gathering, synthesizing, formatting, and delivering the final output without you guiding each step.</p>
+    </div>
+
+    <h3>What Perplexity Computer can do</h3>
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Multi-step research</h3>
+        <p>Chain together many searches and synthesize findings into a structured report automatically — no manual follow-ups needed.</p>
+      </div>
+      <div class="card card-teal">
+        <div class="card-icon">📊</div>
+        <h3>Market analysis</h3>
+        <p>Research competitors, pricing, and trends across dozens of sources. Format the results into a comparison report, ready to present.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">✈️</div>
+        <h3>Travel planning</h3>
+        <p>Find flights, hotels, local tips, and itinerary ideas. Compile into a full travel plan without you searching anything.</p>
+      </div>
+      <div class="card card-amber">
+        <div class="card-icon">📋</div>
+        <h3>Document review</h3>
+        <p>Analyze contracts, reports, or policy documents. Identify key clauses, risks, and action items autonomously.</p>
+      </div>
+    </div>
+
+    <h3>How it works technically</h3>
+    <p>Perplexity Computer uses many AI models under the hood. It selects the best model for each step of a task. For complex workflows, it creates <strong>sub-agents</strong> — specialized workers that handle specific parts of the task in parallel, then merge their findings.</p>
+
+    <div class="callout callout-amber">
+      <div class="callout-icon">⚠️</div>
+      <div class="callout-body">
+        <p><strong>Paid plans, and it uses credits.</strong> Computer work draws on your allowance or credits, and big jobs can use a lot. Review its output carefully. Treat it as a strong first draft, not a final authority.</p>
+      </div>
+    </div>
+
+    <h3>Personal Computer (always-on AI)</h3>
+    <p>A step beyond: <strong>Personal Computer</strong> runs the agent with access to your own machine, such as a Mac mini left switched on, so it can work with local files and apps while you are away. That is powerful and risky. Give it only the folders and accounts it needs, and read what it asks to approve.</p>
+  </div>
+
+  <!-- COMET -->
+  <div id="comp-comet" class="sub-content">
+    <h3>Comet Browser — AI baked into every webpage</h3>
+    <p>Comet is Perplexity's own web browser, built on Chromium (same engine as Chrome). It looks and works like a regular browser — but with an AI assistant integrated into every page you visit.</p>
+
+    <div class="card-grid">
+      <div class="card card-teal">
+        <div class="card-icon">💬</div>
+        <h3>Chat with any page</h3>
+        <p>Visit any webpage and ask questions about its content. "What's the key argument in this article?" "Summarize the product specs." The AI reads the page and answers.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📑</div>
+        <h3>Page summarization</h3>
+        <p>Instantly summarize long articles, papers, and reports. Get the key points without reading the whole thing. One click.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌍</div>
+        <h3>Translation</h3>
+        <p>Ask for a translation or ask questions in English about a foreign-language page. Check important wording with a native source.</p>
+      </div>
+      <div class="card card-amber">
+        <div class="card-icon">⚡</div>
+        <h3>Agentic tasks</h3>
+        <p>Give Comet a task such as finding flights or filling in a form. It acts in your browser, using your logins. Watch it, confirm anything that pays or sends, and remember a web page can contain hidden instructions meant to trick an agent.</p>
+      </div>
+    </div>
+
+    <h3>Comet plans and access</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Plan</th><th>Cost</th><th>What's Included</th></tr></thead>
+        <tbody><tr><td>Comet browser</td><td>Free</td><td>Assistant in the page, summaries, translation, basic tasks</td></tr>
+<tr><td>Comet Plus</td><td>$5/month; included with Pro and Max</td><td>Publisher content bundle. Its sales page has been reported offline, so check it is still offered</td></tr>
+<tr><td>Paid Perplexity plans</td><td>From $20/month</td><td>Higher limits and more agent work</td></tr>
+</tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <div class="callout-icon">💡</div>
+      <div class="callout-body">
+        <p><strong>For developers:</strong> Comet is especially useful for reading documentation. Highlight code snippets, ask Comet to explain them, find related docs, or suggest improvements — all without leaving the page. It's a significant productivity upgrade for technical research.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODEL COUNCIL -->
+  <div id="comp-council" class="sub-content">
+    <h3>Model Council — Several models, one answer</h3>
+    <p>Instead of one AI's view, you get several at once, plus a summary of where they agree and differ. It is now a skill inside Computer.</p>
+
+    <div class="highlight-box">
+      <h3>The analogy</h3>
+      <p>Imagine three brilliant doctors reviewing the same case at once. One is a Stanford generalist, one is a Mayo Clinic specialist, one is a Johns Hopkins researcher. Instead of choosing which expert to trust, you get all three opinions — and a fourth doctor who reads all three reports and highlights the consensus and the disagreements.</p>
+    </div>
+
+    <h3>How Model Council works</h3>
+    <ol>
+      <li>You submit a query</li>
+      <li>Perplexity sends it to <strong>several leading models</strong> (the line-up changes over time)</li>
+      <li>Each responds on its own</li>
+      <li>Perplexity synthesizes the responses — surfacing points of agreement, disagreement, and unique insights from each</li>
+    </ol>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-icon">⚖️</div>
+        <h3>Good for: High-stakes decisions</h3>
+        <p>Investment ideas, legal or medical background reading, big strategy choices. It informs your decision; it does not replace a professional.</p>
+      </div>
+      <div class="card card-teal">
+        <div class="card-icon">🧪</div>
+        <h3>Good for: Fact verification</h3>
+        <p>Agreement is a useful signal, not proof: models can share the same wrong source. Disagreement tells you where to check by hand.</p>
+      </div>
+    </div>
+
+    <div class="callout callout-amber">
+      <div class="callout-icon">⚠️</div>
+      <div class="callout-body">
+        <p><strong>Max feature.</strong> It costs more than a normal question and takes longer. If you rarely need a second opinion, Pro plus opening the sources yourself covers most work.</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 5 — PRICING
+══════════════════════════════════════ -->
+<div id="tab-pricing" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 05 — Plans &amp; Pricing</div>
+  <h2>What you pay and what you get</h2>
+  <p>US prices checked December 2026. The step from Free to Pro is big. The step from Pro to Max is mainly about Model Council and much higher limits.</p>
+
+  <div class="pricing-grid">
+    <div class="pricing-card">
+      <div class="plan-name">Free</div>
+      <div class="plan-price">$0</div>
+      <div class="plan-period">forever free</div>
+      <ul class="plan-features">
+        <li>Weekly Instant allowance</li>
+        <li>Limited higher-effort use</li>
+        <li>Automatic model choice</li>
+        <li>Basic file uploads</li>
+        <li>Comet browser</li>
+        <li>Projects with tight limits</li>
+        <li>No Computer agent</li>
+        <li>No Model Council</li>
+      </ul>
+    </div>
+    <div class="pricing-card featured">
+      <div class="plan-name">Pro ⭐ Best value</div>
+      <div class="plan-price">$20<sub>/mo</sub></div>
+      <div class="plan-period">about $16.67/mo paid yearly · education discounts exist</div>
+      <ul class="plan-features">
+        <li>Deep Research (in Computer)</li>
+        <li>Weekly allowance for higher effort</li>
+        <li>Choice of models</li>
+        <li>Computer agent</li>
+        <li>Projects with more files</li>
+        <li>Pages, where available</li>
+        <li>Image generation</li>
+        <li>Comet Plus included</li>
+      </ul>
+    </div>
+    <div class="pricing-card">
+      <div class="plan-name">Max</div>
+      <div class="plan-price">$200<sub>/mo</sub></div>
+      <div class="plan-period">yearly billing is cheaper</div>
+      <ul class="plan-features">
+        <li>Everything in Pro</li>
+        <li>Model Council</li>
+        <li>Monthly Computer credits</li>
+        <li>Personal Computer</li>
+        <li>Early access to new features</li>
+        <li>Priority support</li>
+        <li>Highest limits across features</li>
+      </ul>
+    </div>
+    <div class="pricing-card enterprise">
+      <div class="plan-name">Enterprise</div>
+      <div class="plan-price">$40<sub>+</sub></div>
+      <div class="plan-period">per seat/month</div>
+      <ul class="plan-features">
+        <li>Enterprise Pro: from $40/seat</li>
+        <li>Enterprise Max: much higher price and limits</li>
+        <li>Discounts for education and non-profits</li>
+        <li>SSO (single sign-on)</li>
+        <li>Audit logs on higher tiers</li>
+        <li>Shared team Projects</li>
+        <li>Admin controls</li>
+        <li>Data not used for training</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Which plan is right for you?</h3>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="tag tag-gray">Free</div>
+      <h3>For casual users</h3>
+      <p>If you use it now and then, Free is fine. Heavy research will hit the weekly limits and needs a paid plan for Computer.</p>
+    </div>
+    <div class="card card-teal">
+      <div class="tag tag-teal">Pro — $20/month</div>
+      <h3>For most professionals</h3>
+      <p>The usual choice for daily research, competitor checks, study or fact-checking. Try it for a month and see whether it saves you real time.</p>
+    </div>
+    <div class="card card-amber">
+      <div class="tag tag-amber">Max — $200/month</div>
+      <h3>For power researchers</h3>
+      <p>Makes sense if you need Model Council, run many Computer jobs or keep hitting Pro limits. Most solo users do not.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h3>Enterprise plan details</h3>
+
+  <div class="table-wrap">
+    <table class="data-table"><tr><th>Feature</th><th>Enterprise (from $40/seat)</th><th>Why it matters</th></tr><tr><td>Usage limits</td><td>Set per tier</td><td>Ask sales for current numbers</td></tr><tr><td>Single sign-on</td><td>✓</td><td>One company login</td></tr><tr><td>User provisioning and audit logs</td><td>Higher tiers</td><td>Needed for many compliance teams</td></tr><tr><td>Your data used for training</td><td>Not used, per Perplexity</td><td>Confirm in your contract</td></tr></table>
+  </div>
+
+  <div class="callout">
+    <div class="callout-icon">📚</div>
+    <div class="callout-body">
+      <p><strong>Students and academics:</strong> Perplexity has offered a cheaper Education plan with a student check. Price and eligibility vary by country, so verify before counting on it.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h3>Comet Plus — the publisher add-on</h3>
+  <p>Comet Plus was launched as a $5/month add-on for content from partner publishers, included with Pro and Max. The partner list has changed, and the sales page was reported offline in late 2026. Check what you get before paying.</p>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 6 — SONAR API
+══════════════════════════════════════ -->
+<div id="tab-api" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 06 — Agent API</div>
+  <h2>Building with Perplexity</h2>
+  <p>Developers can add Perplexity's web-grounded answers to their own apps. The old <strong>Sonar</strong> chat endpoint has reached end of support; new code should use the <strong>Agent API</strong>.</p>
+
+  <div class="highlight-box">
+    <h3>What "web-grounded" means for your app</h3>
+    <p>Many AI APIs answer from training data, which can be out of date. With web search switched on, Perplexity grounds answers in live pages and returns the sources as data your app can show.</p>
+  </div>
+
+  <h3>What you can choose</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Option</th><th>What it is</th><th>Cost</th><th>Best For</th></tr></thead>
+      <tbody><tr><td><code>effort="fast"</code> / <code>"low"</code></td><td>A preset picks model and search depth</td><td>Cheapest</td><td>Quick lookups, high volume</td></tr>
+<tr><td><code>effort="medium"</code> / <code>"high"</code></td><td>Deeper preset, more searching</td><td>More</td><td>Comparisons and analysis</td></tr>
+<tr><td><code>perplexity/sonar</code></td><td>$0.25 in / $2.50 out per 1M tokens</td><td>Search calls extra, about $1 per 1,000 for fast search</td><td>You want control of model and tools</td></tr>
+<tr><td>Old <code>sonar-pro</code>, <code>sonar-deep-research</code></td><td>Legacy names</td><td>Do not start new work on them</td><td>Move to the Agent API</td></tr>
+</tbody>
+    </table>
+  </div>
+
+  <div class="callout callout-amber">
+    <div class="callout-icon">⚠️</div>
+    <div class="callout-body">
+      <p><strong>Deep jobs cost more than they look.</strong> Reasoning, search calls and long outputs all add up. Read <code>response.usage.cost</code> after test calls and budget from real numbers.</p>
+    </div>
+  </div>
+
+  <h3>Getting started (it's very fast)</h3>
+  <p>Install the official library, set your key as an environment variable, and send a request:</p>
+
+  <div class="code-label">Python — Agent API quickstart</div>
+  <div class="code-block"><pre><span class="cm"># pip install -U perplexityai</span>
+<span class="cm"># export PERPLEXITY_API_KEY="your-key"   (never put keys in code)</span>
+<span class="kw">from</span> perplexity <span class="kw">import</span> Perplexity
 
 client = Perplexity()
+
 response = client.responses.create(
-    model="perplexity/sonar",
-    tools=[{"type": "web_search", "filters": {"search_recency_filter": "week"}}],
-    input="New studies on AI reading chest X-rays. List with links.",
+    model=<span class="str">"perplexity/sonar"</span>,
+    <span class="cm"># without web_search: no live web and no citations</span>
+    tools=[{<span class="str">"type"</span>: <span class="str">"web_search"</span>}],
+    input=<span class="str">"What are current good practices for RAG systems?"</span>,
 )
-print(response.output_text)</pre></div></div><div class="az-header" onclick="toggleAZ(this)"><span class="az-step">I</span><span class="az-title">Verify, then write</span><span class="az-chevron">›</span></div><div class="az-body"><p>Every figure in her article traces to a source she opened herself. Perplexity found the trail. Nadia did the judging.</p></div></div><p style="font-size:.8rem;opacity:.7;margin-top:28px">Checked December 2026 against the Perplexity Help Center (Instant and effort levels; Deep Research and Model Council in Computer), docs.perplexity.ai (changelog, Agent API quickstart) and recent third-party pricing summaries. Confirm prices before you pay.</p></div></div>
+
+<span class="kw">if</span> response.status == <span class="str">"completed"</span>:
+    print(response.output_text)          <span class="cm"># has markers like [web:1]</span>
+
+<span class="cm"># print the sources those markers point to</span>
+<span class="kw">for</span> item <span class="kw">in</span> response.output:
+    <span class="kw">if</span> item.type == <span class="str">"search_results"</span>:
+        <span class="kw">for</span> r <span class="kw">in</span> item.results:
+            print(<span class="str">f"[web:{r.id}] {r.title} {r.url}"</span>)
+
+print(response.usage.cost)               <span class="cm"># what you paid</span></pre></div>
+
+  <h3>Controlling how much it searches</h3>
+  <p>In the old Sonar API you set <code>search_context_size</code> to low, medium or high. In the Agent API the effort preset does most of that tuning. You can also filter the search, for example to the last week:</p>
+
+  <div class="table-wrap">
+    <div class="code-block"><pre>tools=[{<span class="str">"type"</span>: <span class="str">"web_search"</span>,
+        <span class="str">"filters"</span>: {<span class="str">"search_recency_filter"</span>: <span class="str">"week"</span>}}]</pre></div>
+  </div>
+
+  <h3>Rate limits and tiers</h3>
+  <p>Rate limits (how many requests you may send per minute) rise as your account buys more credit. The numbers change and differ by API, so read the current table at docs.perplexity.ai and handle "429 Too Many Requests" by waiting and retrying.</p>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="tag tag-gray">Tier 0</div>
+      <h3>New account</h3>
+      <p>Low limits, enough for first tests</p>
+    </div>
+    <div class="card">
+      <div class="tag tag-teal">Tier 1–3</div>
+      <h3>Some credit bought</h3>
+      <p>Higher limits for early products</p>
+    </div>
+    <div class="card card-teal">
+      <div class="tag tag-amber">Tier 4–5</div>
+      <h3>Larger spend</h3>
+      <p>Room for production apps</p>
+    </div>
+  </div>
+
+  <h3>What developers build with it</h3>
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-icon">🤖</div>
+      <h3>Research chatbots</h3>
+      <p>Customer support tools and internal knowledge bases that answer with real-time web data plus your company docs — grounded in current information.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">📈</div>
+      <h3>Market intelligence</h3>
+      <p>Automated competitor tracking, pricing monitoring, and industry news digests — powered by live web search without manual curation.</p>
+    </div>
+    <div class="card card-teal">
+      <div class="card-icon">🔎</div>
+      <h3>Fact-checking pipelines</h3>
+      <p>Content verification workflows that check claims against live web sources and return structured citation data for audit trails.</p>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 7 — COMPARISON
+══════════════════════════════════════ -->
+<div id="tab-compare" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 07 — Comparison</div>
+  <h2>Perplexity vs ChatGPT vs Claude</h2>
+  <p>These three tools are often lumped together as AI assistants. They overlap more each month, but their centre of gravity still differs.</p>
+
+  <div class="highlight-box">
+    <h3>The one-line summary</h3>
+    <p><strong>Perplexity</strong> is built around research with citations. <strong>ChatGPT</strong> is a broad all-round assistant. <strong>Claude</strong> is strong at long documents, writing and code. This is a starting point, not a ranking.</p>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th style="color:var(--teal)">Perplexity AI</th>
+          <th>ChatGPT</th>
+          <th>Claude</th>
+        </tr>
+      </thead>
+      <tbody><tr><td>Best for</td><td>Research, fact-checking, cited answers</td><td>Broad everyday tasks, creation, coding</td><td>Long documents, analysis, writing, coding</td></tr>
+<tr><td>Web search</td><td>Central, on by default</td><td>✓ Built in</td><td>✓ Built in</td></tr>
+<tr><td>Citations</td><td>Numbered, central to the product</td><td>When it searches</td><td>When it searches</td></tr>
+<tr><td>Advertising</td><td>Phased out</td><td>Ads on some plans</td><td>No ads</td></tr>
+<tr><td>Deep research</td><td>✓ In Computer</td><td>✓</td><td>✓ Research</td></tr>
+<tr><td>Agent work</td><td>Computer, Comet</td><td>✓</td><td>✓</td></tr>
+<tr><td>Code and long writing</td><td>Not the focus</td><td>✓ Strong</td><td>✓ Strong</td></tr>
+<tr><td>Entry paid plan</td><td>$20/month Pro</td><td>Paid tiers, around $20 for Plus</td><td>Around $20 for Pro</td></tr>
+</tbody>
+    </table>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>The workflow: use all three</h2>
+  <p>You do not have to pick one tool. Here is a workflow that uses each for what it does well. One good tool is enough for many jobs.</p>
+
+  <div class="card-grid">
+    <div class="card card-teal">
+      <div class="tag tag-teal">Step 1 — Perplexity</div>
+      <h3>Research phase</h3>
+      <p>Use Perplexity (higher effort or Deep Research) to gather facts and sources. Keep the findings in a Project.</p>
+    </div>
+    <div class="card">
+      <div class="tag tag-gray">Step 2 — Claude</div>
+      <h3>Analysis phase</h3>
+      <p>Paste your Perplexity findings into Claude. Ask for deep analysis, counterarguments, or a nuanced interpretation. Claude's long context and reasoning excel here.</p>
+    </div>
+    <div class="card card-amber">
+      <div class="tag tag-amber">Step 3 — ChatGPT</div>
+      <h3>Creation phase</h3>
+      <p>Use ChatGPT to produce the final output — a presentation, report structure, email draft, or code. ChatGPT is strongest at structured creation tasks.</p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <h2>When to choose Perplexity specifically</h2>
+
+  <div class="card-grid">
+    <div class="card">
+      <div class="card-icon">✅</div>
+      <h3>Use Perplexity when...</h3>
+      <ul style="padding-left: 16px;">
+        <li>You need current facts (today's prices, recent events)</li>
+        <li>Every claim needs a verifiable source</li>
+        <li>You're doing research that could be wrong and needs citation trails</li>
+        <li>You want to search academic literature (academic sources)</li>
+        <li>You want results without paid placements</li>
+        <li>You're doing competitive or market intelligence</li>
+      </ul>
+    </div>
+    <div class="card card-amber">
+      <div class="card-icon">❌</div>
+      <h3>Don't use Perplexity for...</h3>
+      <ul style="padding-left: 16px;">
+        <li>Writing long essays, articles, or creative content</li>
+        <li>Generating or debugging complex code</li>
+        <li>Deep editing of a very long document</li>
+        <li>Extended multi-turn creative conversations</li>
+        <li>Tasks where real-time web data isn't needed</li>
+      </ul>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TAB 8 — A–Z EXAMPLE
+══════════════════════════════════════ -->
+<div id="tab-az" class="tab-content">
+<div class="container">
+
+  <div class="section-label">Tab 08 — A–Z Example</div>
+  <h2>Project Cartograph</h2>
+  <p>Meet <strong>Nadia Osei</strong>, a freelance investigative journalist. She's been commissioned to write a 5,000-word deep-dive on how AI is transforming radiology — a complex, technical topic she knows nothing about yet.</p>
+  <p>She has Perplexity Pro. Let's walk through her process. Nadia is fictional, and the answers she gets are described only to show the method. Do not quote them as facts about radiology.</p>
+
+  <div class="callout">
+    <div class="callout-icon">🗺️</div>
+    <div class="callout-body">
+      <p><strong>The goal:</strong> Go from zero domain knowledge to a structured, cited research brief that is ready to turn into an article.</p>
+    </div>
+  </div>
+
+  <!-- ACCORDION STEPS -->
+  <div id="az-accordion">
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">A</span>
+      <span class="az-title">Set up a dedicated Project</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Nadia creates a new Project called <strong>"AI in Radiology — Cartograph"</strong> and adds custom instructions:</p>
+      <div class="code-block"><pre><span class="str">You are helping me research AI in medical imaging and radiology
+for an investigative journalism piece. Prioritize:
+- Peer-reviewed research and clinical studies
+- Named hospitals, companies, and clinicians when possible
+- Real-world deployment data, not just research projections
+- Potential risks and controversies alongside benefits
+Say clearly when evidence is weak or disputed.</span></pre></div>
+      <p>Every query she asks in this Project will now be framed by these instructions. She doesn't have to repeat her context with every question.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">B</span>
+      <span class="az-title">Landscape overview — first big question</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Nadia starts with a broad orientation question with <strong>higher effort</strong>:</p>
+      <div class="code-block"><pre><span class="str">What is the current state of AI in radiology right now?
+Which companies, hospital systems, and FDA-cleared tools are
+leading the field? What are radiologists saying about it?</span></pre></div>
+      <p>She gets a structured answer with a map of the field: the kinds of tools in use, companies, regulators and professional bodies, each with sources. She opens several to see whether they say what the answer claims.</p>
+      <p><strong>Habit:</strong> A big number looks great in an article. Before noting it, she opens the regulator's own list and checks the figure and its date.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">C</span>
+      <span class="az-title">Switch to academic sources for the science</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>She limits the search to <strong>academic sources</strong> and asks:</p>
+      <div class="code-block"><pre><span class="str">What does the peer-reviewed literature say about AI performance
+versus radiologist performance in detecting early-stage lung cancer
+and breast cancer? What are the major recent clinical trials?</span></pre></div>
+      <p>Now the citations point to journals instead of press releases. For each study she notes who was tested, how many people, who paid, and whether it was a trial or a look back at old scans.</p>
+      <p>She saves these citations into her Project for later reference.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">D</span>
+      <span class="az-title">Deep Research on the controversy angle</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Every good investigative piece needs a conflict. Nadia uses <strong>Deep Research</strong> to find it:</p>
+      <div class="code-block"><pre><span class="str">What are the main criticisms, controversies, and documented
+failures of AI in radiology? Include: radiologist job displacement
+concerns, AI misdiagnosis incidents, bias in training data,
+regulatory gaps, and pushback from medical associations.</span></pre></div>
+      <p>In Computer she runs the Deep Research skill. After some minutes it returns a structured report: possible bias from unbalanced training data, reported errors, views from professional bodies, and open questions about who is liable.</p>
+      <p><strong>This becomes the spine of her article.</strong> The tension between AI's genuine capabilities and these real-world problems is the story.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">E</span>
+      <span class="az-title">Upload a key report for analysis</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Nadia found a long regulator report on AI medical devices. She adds it to her Project and asks:</p>
+      <div class="code-block"><pre><span class="str">Based on this FDA report: what does it say about monitoring after approval? Which device
+categories had the most rejections? Are there any clearances that
+were later revoked?</span></pre></div>
+      <p>The answer points to places in the document. She turns to those pages herself. If the report does not give a figure, she does not let the tool estimate one.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">F</span>
+      <span class="az-title">Follow-up drilling — the liability question</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>The report mentioned liability but did not go deep enough. Nadia follows up in the same thread:</p>
+      <div class="code-block"><pre><span class="str">Go deeper on the liability question. If an AI system misses a
+tumor and a patient dies, who is legally responsible — the
+radiologist who reviewed the AI output, the hospital, or the
+AI company? Find real legal cases or expert legal opinions on this.</span></pre></div>
+      <p>It finds legal commentary and professional guidance, and says where the law is unsettled. She asks for the original court record before mentioning any case, and interviews a lawyer. Liability rules differ by country.</p>
+      <p>This gives her good questions for an interview. A summary is not a quote.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">G</span>
+      <span class="az-title">Switch models for a different perspective</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Nadia wants to find her blind spots. She picks a different model and asks:</p>
+      <div class="code-block"><pre><span class="str">Given what I've researched so far about AI in radiology, what
+important angles or counterarguments am I likely missing?
+What would a radiologist who supports AI say is being overlooked?</span></pre></div>
+      <p>It suggests she has underweighted the positive story: places with too few radiologists may gain the most. She checks that with health-organisation sources.</p>
+      <p>She incorporates this into her article's framing — the story isn't "AI is dangerous," it's "AI is powerful, and the institutions governing it haven't caught up."</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">H</span>
+      <span class="az-title">Organize findings and share them</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Nadia now has several threads in her Project. She turns the key one into a Page, or exports it, keeping the citations. She checks who can open the link and sends it to her editor.</p>
+      <p>She removes anything she has not verified and adds a short summary at the top.</p>
+      <p>The brief comes together much faster than by hand. The checking still takes real time, and it should.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">I</span>
+      <span class="az-title">Verify a key claim with Model Council</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Her headline claim: "AI matches specialist radiologists at finding early lung cancer." She tests it with <strong>Model Council</strong> (on a Max plan):</p>
+      <div class="code-block"><pre><span class="str">Evaluate this claim: "AI now matches or exceeds specialist
+radiologist performance in detecting early-stage lung cancer."
+Is this supported by current peer-reviewed evidence, or is it
+overstated? What are the important caveats?</span></pre></div>
+      <p>The models broadly agree that the claim depends heavily on conditions, and they stress different weaknesses in the studies. She reads the key studies and rewrites the line: "In some controlled studies, AI performs close to specialists; everyday hospital results are less certain."</p>
+      <p>More accurate and easier to defend. She also asks a radiologist to review the sentence.</p>
+    </div>
+
+    <div class="az-header" onclick="toggleAZ(this)">
+      <span class="az-step">J</span>
+      <span class="az-title">Final: extract quotes and hand off to writing</span>
+      <span class="az-chevron">›</span>
+    </div>
+    <div class="az-body">
+      <p>Nadia asks one final query to pull together the most quotable, specific facts for her article:</p>
+      <div class="code-block"><pre><span class="str">From everything we've researched, give me 8-10 specific, citation-backed
+statistics and facts I can use as anchor points in the article.
+Format: each fact on one line with its source URL.</span></pre></div>
+      <p>She gets a numbered list with a link per fact. She opens every link, drops two that do not support the wording, and keeps the rest.</p>
+      <p>Then she writes the article, with help from Claude or ChatGPT for structure, using only checked facts. Perplexity found the trail. Nadia did the judging.</p>
+
+      <div class="callout callout-amber">
+        <div class="callout-icon">🎯</div>
+        <div class="callout-body">
+          <p><strong>The Perplexity workflow in one sentence:</strong> Use Perplexity for research (gather + verify + cite), then hand off to Claude or ChatGPT for creation (analyze + write + produce). The handoff is the key move.</p>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end accordion -->
+
+</div>
+</div>
+
+<!-- ─── FOOTER ─── -->
+<div class="guide-footer">
+  <div class="signal-bars" style="display:inline-flex; margin-bottom:12px; opacity:0.4"><span></span><span></span><span></span><span></span><span></span></div>
+  <div>Perplexity AI Guide · Signal Lab Series · December 2026</div>
+  <div style="margin-top:4px">Checked December 2026 against the Perplexity Help Center, docs.perplexity.ai and third-party pricing summaries. Features are changing fast. Verify at perplexity.ai before you pay.</div>
+</div>
 
 <script>
   function switchTab(id) {
